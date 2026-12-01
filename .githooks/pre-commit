@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Secret guard. Enable once after clone:  git config core.hooksPath .githooks
+exec "$(git rev-parse --show-toplevel)/scripts/check_secrets.sh"
